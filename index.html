@@ -169,10 +169,14 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88
 .person{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
 .person.pi{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:start}
 .ph,.person img{width:96px;height:96px;border-radius:50%;object-fit:cover;display:grid;place-items:center;background:var(--eosin-l);color:var(--haem);font:600 30px Newsreader,serif;border:4px solid var(--eosin);margin-bottom:14px}
+.person.pi img{width:140px;height:140px}
 .person h3{margin-bottom:2px}.role{color:var(--eosin);font-weight:600;font-size:15px;margin:0 0 10px}
 .person p{color:var(--soft);margin:0 0 8px;font-size:15.5px}
 .person.join{border-style:dashed;display:flex;flex-direction:column;justify-content:center}
-.note{font-size:13px;color:var(--soft);margin-top:16px}
+.alum-h{margin-top:40px}
+.alumni{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px 20px}
+.alumni li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;display:flex;flex-direction:column}
+.alumni span{color:var(--soft);font-size:15px}
 @media(max-width:600px){.person.pi{grid-template-columns:1fr}}
 </style>
 <section class="band" id="people" style="background:var(--eosin-l)">
@@ -180,7 +184,7 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88
     <h2>People</h2>
     <div class="people">
       <article class="person pi">
-        <div class="ph" aria-hidden="true">NM</div>
+        <img src="images/neil.jpg" alt="Dr Neil McCarthy" width="140" height="140">
         <div>
           <h3>Dr Neil McCarthy</h3>
           <p class="role">Principal Investigator · Senior Lecturer in Immunology · MRC Career Development Fellow</p>
@@ -189,18 +193,25 @@ header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88
           <p><a href="mailto:n.e.mccarthy@qmul.ac.uk">n.e.mccarthy@qmul.ac.uk</a> · <a href="https://twitter.com/neilemccarthy">@neilemccarthy</a></p>
         </div>
       </article>
-      <article class="person">
-        <div class="ph" aria-hidden="true">LM</div>
-        <h3>Liya Mathew</h3>
-        <p class="role">Researcher</p>
-        <p>First author of our 2026 PLoS Biology study on γδ T-cell control of gut fungi in Crohn's disease.</p>
-      </article>
+      <article class="person"><img src="images/sean.jpg" alt="Dr Sean Carlson" width="96" height="96"><h3>Dr Sean Carlson</h3><p class="role">Clinical Research Fellow</p></article>
+      <article class="person"><img src="images/tatum.jpg" alt="Dr Tatum Sass" width="96" height="96"><h3>Dr Tatum Sass</h3><p class="role">Visiting Research Fellow</p><p>Cleveland Clinic</p></article>
+      <article class="person"><div class="ph" aria-hidden="true">MK</div><h3>Maryam Khan</h3><p class="role">PhD student</p></article>
+      <article class="person"><div class="ph" aria-hidden="true">ZC</div><h3>Zoe Carpenter</h3><p class="role">PhD student</p></article>
+      <article class="person"><div class="ph" aria-hidden="true">MA</div><h3>Manar Altanoon</h3><p class="role">PhD student</p></article>
       <article class="person join">
         <h3>Could this be you?</h3>
         <p>We welcome enquiries from students and postdocs. <a href="#join">See how to join</a>.</p>
       </article>
     </div>
-    <p class="note">Team list is a starting point: add current members, roles and photos.</p>
+
+    <!-- To add an alumnus: copy one <li> line. -->
+    <h3 class="alum-h">Lab alumni</h3>
+    <ul class="alumni">
+      <li><b>Dr Liya Mathew</b><span>now at University of Bristol</span></li>
+      <li><b>Dr Megan O'Brien</b><span>now at Trinity College Dublin</span></li>
+      <li><b>Dr Claire Pardieu</b><span>now at Queen Mary University of London</span></li>
+      <li><b>Ellie Crawley</b><span>now at King's College London</span></li>
+    </ul>
   </div>
 </section>
 
